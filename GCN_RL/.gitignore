@@ -1,0 +1,11 @@
+# Ignore caches globally
+__pycache__/
+.DS_Store
+
+# Ignore heavey data file 
+monkey_data/
+
+# Ignore heavey checkpoint file 
+test_runs/
+outputs/
+

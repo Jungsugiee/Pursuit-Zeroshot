@@ -1,0 +1,6 @@
+--- figure5_c ---
+Experiment_ID,Model_Type,Formula,Group_By,Term,Degree_of_Freedom,Coefficient,Odds_Ratio,Std_Error,Test_Statistic,P_Value,CI_95_Lower,CI_95_Upper,Significance,N_Obs
+fig5_c,OLS,com ~ prey_num,None,prey_num,148.0,2.67870238,-,0.12183804,21.98576393,1.783841405759885e-48,2.43793549,2.91946927,***,150
+--- figure5_d ---
+Experiment_ID,Model_Type,Formula,Group_By,Term,Degree_of_Freedom,Coefficient,Odds_Ratio,Std_Error,Test_Statistic,P_Value,CI_95_Lower,CI_95_Upper,Significance,N_Obs
+fig5_d,OLS,com ~ delta_v,None,delta_v,147.0,-3.82620347,-,0.67987252,-5.62782489,8.957954254996353e-08,-5.16979018,-2.48261676,***,149

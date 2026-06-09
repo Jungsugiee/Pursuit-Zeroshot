@@ -1,0 +1,3 @@
+--- figure2_d ---
+Experiment_ID,Test_Type,Group,N_Control,Mean_Control,SD_Control,N_Exp,Mean_Exp,SD_Exp,Degree_of_Freedom,T-Statistic,P-Value,Significance
+fig2_d,Welch's t-test two-sided,Total,30,0.056,0.027,30,0.552,0.072,37.04423205005476,35.144,4.7222325873495834e-30,***

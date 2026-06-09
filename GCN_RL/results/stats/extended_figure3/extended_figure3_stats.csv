@@ -1,0 +1,51 @@
+--- ex_figure3_a1 ---
+Experiment_ID,Model_Type,Formula,Group_By,Term,Degree_of_Freedom,Coefficient,Odds_Ratio,Std_Error,Test_Statistic,P_Value,CI_95_Lower,CI_95_Upper,Significance,N_Obs
+ex_fig3_a_task2,LMM,RMSE ~ Time_Num * agent,Time,Time_Num:agent[T.withoutAffd],3996,0.39324282,-,0.16726046,2.3510806,0.01871897852649042,0.06541834,0.7210673,*,4000
+--- ex_figure3_a2 ---
+Experiment_ID,Model_Type,Formula,Group_By,Term,Degree_of_Freedom,Coefficient,Odds_Ratio,Std_Error,Test_Statistic,P_Value,CI_95_Lower,CI_95_Upper,Significance,N_Obs
+ex_fig3_a_task2,LMM,RMSE ~ Time_Num * agent,Time,Time_Num:agent[T.withoutAffd],3996,0.51085631,-,0.16774061,3.04551356,0.0023228330021371766,0.18209075,0.83962186,**,4000
+--- ex_figure3_b1 ---
+Experiment_ID,Test_Type,Group,N_Control,Mean_Control,SD_Control,N_Exp,Mean_Exp,SD_Exp,Degree_of_Freedom,T-Statistic,P-Value,Significance
+ex_fig3_b1,Welch's t-test two-sided,1280X720,30,0.97,0.026,30,0.72,0.07,36.85243742114867,-18.344,4.039405817258082e-20,***
+ex_fig3_b1,Welch's t-test two-sided,1920X1080,30,0.976,0.021,30,0.709,0.073,33.854589783570304,-19.122,1.0168989381250168e-19,***
+ex_fig3_b1,Welch's t-test two-sided,2560X1440,30,0.988,0.021,30,0.691,0.08,33.16482563907075,-19.715,6.918758286687383e-20,***
+--- ex_figure3_b2 ---
+Experiment_ID,Test_Type,Group,N_Control,Mean_Control,SD_Control,N_Exp,Mean_Exp,SD_Exp,Degree_of_Freedom,T-Statistic,P-Value,Significance
+ex_fig3_b1,Welch's t-test two-sided,0.25,30,0.985,0.034,30,0.646,0.135,32.72668941370618,-13.379,8.06861961415586e-15,***
+ex_fig3_b1,Welch's t-test two-sided,0.5,30,0.99,0.03,30,0.673,0.101,34.09034861396791,-16.415,9.351852691161455e-18,***
+ex_fig3_b1,Welch's t-test two-sided,0.75,30,0.988,0.032,30,0.746,0.16,31.332100760472333,-8.106,3.4478353387553073e-09,***
+ex_fig3_b1,Welch's t-test two-sided,1.0,29,0.991,0.046,29,0.872,0.197,31.0972263728602,-3.175,0.003371946845812942,**
+--- ex_figure3_c1 ---
+Experiment_ID,Test_Type,Group,N_Control,Mean_Control,SD_Control,N_Exp,Mean_Exp,SD_Exp,Degree_of_Freedom,T-Statistic,P-Value,Significance
+ex_fig3_c1,Welch's t-test two-sided,10-14,30,0.98,0.019,30,0.715,0.069,33.56024793433123,-20.357,1.848165228472981e-20,***
+ex_fig3_c1,Welch's t-test two-sided,4-8,30,0.97,0.029,30,0.736,0.061,41.409882643056605,-19.168,3.3371481116101358e-22,***
+ex_fig3_c1,Welch's t-test two-sided,7-11,30,0.982,0.018,30,0.714,0.081,31.949484086068384,-17.708,4.4453833480692275e-18,***
+--- ex_figure3_c2 ---
+Experiment_ID,Test_Type,Group,N_Control,Mean_Control,SD_Control,N_Exp,Mean_Exp,SD_Exp,Degree_of_Freedom,T-Statistic,P-Value,Significance
+ex_fig3_c2,Welch's t-test two-sided,0.25,30,0.983,0.03,30,0.605,0.138,31.75882824898843,-14.641,1.132793014331268e-15,***
+ex_fig3_c2,Welch's t-test two-sided,0.5,30,0.979,0.04,30,0.757,0.133,34.08040689645563,-8.741,3.18288414323044e-10,***
+ex_fig3_c2,Welch's t-test two-sided,0.75,30,0.98,0.046,30,0.798,0.141,35.15210125832072,-6.708,8.938788212736894e-08,***
+ex_fig3_c2,Welch's t-test two-sided,1.0,29,0.977,0.086,29,0.908,0.128,49.07371981880875,-2.414,0.01955874589516893,*
+--- ex_figure3_d1 ---
+Experiment_ID,Test_Type,Group,N_Control,Mean_Control,SD_Control,N_Exp,Mean_Exp,SD_Exp,Degree_of_Freedom,T-Statistic,P-Value,Significance
+ex_fig3_d1,Welch's t-test two-sided,$\mu$,30,0.98,0.019,30,0.715,0.069,33.56024793433123,-20.357,1.848165228472981e-20,***
+ex_fig3_d1,Welch's t-test two-sided,$\mu$ + 0.1,30,0.973,0.018,30,0.699,0.069,32.984152727119955,-20.862,1.4228551518350665e-20,***
+ex_fig3_d1,Welch's t-test two-sided,$\mu$ - 0.1,30,0.941,0.067,30,0.428,0.137,42.209656452298695,-18.399,8.935126455790675e-22,***
+--- ex_figure3_d2 ---
+Experiment_ID,Test_Type,Group,N_Control,Mean_Control,SD_Control,N_Exp,Mean_Exp,SD_Exp,Degree_of_Freedom,T-Statistic,P-Value,Significance
+ex_fig3_d2,Welch's t-test two-sided,0.25,30,0.948,0.096,30,0.448,0.241,38.01876543166357,-10.562,7.262507699679989e-13,***
+ex_fig3_d2,Welch's t-test two-sided,0.5,30,0.944,0.146,28,0.403,0.272,40.72609365577022,-9.368,1.0273187546786924e-11,***
+ex_fig3_d2,Welch's t-test two-sided,0.75,26,0.981,0.098,29,0.335,0.283,35.31675373116021,-11.557,1.4875958558388948e-13,***
+ex_fig3_d2,Welch's t-test two-sided,1.0,18,0.824,0.336,21,0.46,0.434,36.648436244898186,-2.947,0.0055588544862983655,**
+--- ex_figure3_e1 ---
+Experiment_ID,Test_Type,Group,N_Control,Mean_Control,SD_Control,N_Exp,Mean_Exp,SD_Exp,Degree_of_Freedom,T-Statistic,P-Value,Significance
+ex_fig3_e1,Welch's t-test two-sided,2,30,0.98,0.019,30,0.715,0.069,33.56024793433123,-20.357,1.848165228472981e-20,***
+ex_fig3_e1,Welch's t-test two-sided,3,30,0.968,0.024,30,0.629,0.076,34.51126862696605,-23.232,1.177640113634636e-22,***
+ex_fig3_e1,Welch's t-test two-sided,4,30,0.958,0.025,30,0.569,0.057,40.20384805173109,-34.389,1.9551613687805204e-31,***
+ex_fig3_e1,Welch's t-test two-sided,5,30,0.932,0.032,30,0.543,0.076,38.848997054944476,-26.02,3.427885637845771e-26,***
+--- ex_figure3_e2 ---
+Experiment_ID,Test_Type,Group,N_Control,Mean_Control,SD_Control,N_Exp,Mean_Exp,SD_Exp,Degree_of_Freedom,T-Statistic,P-Value,Significance
+ex_fig3_e2,Welch's t-test two-sided,0.25,30,0.967,0.029,30,0.597,0.084,35.70661707957213,-22.926,5.963725194734272e-23,***
+ex_fig3_e2,Welch's t-test two-sided,0.5,30,0.93,0.069,30,0.503,0.136,43.10202881452314,-15.352,4.404092416036521e-19,***
+ex_fig3_e2,Welch's t-test two-sided,0.75,30,0.734,0.228,30,0.425,0.168,53.2828952637749,-5.977,1.9367772981455523e-07,***
+ex_fig3_e2,Welch's t-test two-sided,1.0,16,0.615,0.433,27,0.29,0.374,28.034736584671315,-2.494,0.018820126073486713,*

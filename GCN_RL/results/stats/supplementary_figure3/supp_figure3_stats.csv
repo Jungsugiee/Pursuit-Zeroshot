@@ -1,0 +1,22 @@
+--- supp_figure3_a ---
+Experiment_ID,Test_Type,Group,N_Control,Mean_Control,SD_Control,N_Exp,Mean_Exp,SD_Exp,Degree_of_Freedom,T-Statistic,P-Value,Significance
+supp_fig3_a,Permutation two-sided,1280X720,30,0.985,0.017,30,0.994,0.012,,0.009,0.01766982330176698,*
+supp_fig3_a,Permutation two-sided,1920X1080,30,0.99,0.013,30,1.0,0.0,,0.01,8.99991000089999e-05,***
+supp_fig3_a,Permutation two-sided,2560X1440,30,1.0,0.0,30,0.995,0.01,,-0.005,0.010519894801051989,*
+--- supp_figure3_b ---
+Experiment_ID,Test_Type,Group,N_Control,Mean_Control,SD_Control,N_Exp,Mean_Exp,SD_Exp,Degree_of_Freedom,T-Statistic,P-Value,Significance
+supp_fig3_b,Permutation two-sided,10-14,30,0.989,0.014,30,1.0,0.0,,0.011,2.999970000299997e-05,***
+supp_fig3_b,Permutation two-sided,4-8,30,1.0,0.0,30,1.0,0.0,,0.0,1.0,n.s.
+supp_fig3_b,Permutation two-sided,7-11,30,1.0,0.0,30,1.0,0.0,,0.0,1.0,n.s.
+--- supp_figure3_c ---
+Experiment_ID,Test_Type,Group,N_Control,Mean_Control,SD_Control,N_Exp,Mean_Exp,SD_Exp,Degree_of_Freedom,T-Statistic,P-Value,Significance
+supp_fig3_c,Permutation two-sided,$\mu$,30,0.989,0.014,30,1.0,0.0,,0.011,2.999970000299997e-05,***
+supp_fig3_c,Permutation two-sided,$\mu$ + 0.1,30,1.0,0.0,30,0.999,0.004,,-0.001,1.0,n.s.
+supp_fig3_c,Permutation two-sided,$\mu$ - 0.1,30,0.378,0.061,30,0.324,0.056,,-0.054,0.000939990600093999,***
+--- supp_figure3_d ---
+Experiment_ID,Test_Type,Group,N_Control,Mean_Control,SD_Control,N_Exp,Mean_Exp,SD_Exp,Degree_of_Freedom,T-Statistic,P-Value,Significance
+supp_fig3_d,Permutation two-sided,1,30,0.993,0.011,30,1.0,0.0,,0.007,0.0002599974000259997,***
+supp_fig3_d,Permutation two-sided,2,30,0.989,0.014,30,1.0,0.0,,0.011,9.99990000099999e-06,***
+supp_fig3_d,Permutation two-sided,3,30,0.991,0.013,30,0.999,0.005,,0.008,0.0026799732002679975,**
+supp_fig3_d,Permutation two-sided,4,30,0.995,0.01,30,0.999,0.004,,0.004,0.05942940570594294,n.s.
+supp_fig3_d,Permutation two-sided,5,30,0.991,0.015,30,0.999,0.005,,0.008,0.005049949500504995,**

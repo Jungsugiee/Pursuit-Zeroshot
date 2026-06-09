@@ -1,0 +1,13 @@
+stage: all
+
+paths:
+  agent_input_dir: outputs/test_runs/gcn_rl
+  monkey_data_dir: data/monkey_data
+  output_root: outputs/preprocess/affordance
+
+options:
+  save_config_copy: true
+
+agent:
+  filtered_word: "prey2"
+  source_word: "Base-model"

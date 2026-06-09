@@ -1,0 +1,30 @@
+output_root: "outputs/preprocess/prediction/"
+monkey_data_dir: "data/monkey_data"
+
+random_seed: 44
+sample_size: 100
+batch_size: 64
+
+models:
+  Base-model: "outputs/train_runs/gcn_rl"
+  withoutGCN: "outputs/train_runs/withoutgcn"
+  withoutAffd: "outputs/train_runs/withoutaffd"
+  medium: "outputs/train_runs/medium"
+  high: "outputs/train_runs/high"
+
+conditions:
+  - name: prey1
+    source_type: "prey1"
+    prey_num: 1
+    monkey_task_key: "prey10"
+    cp_type: 2
+    t_start: 1
+    t_end: 30
+
+  - name: prey2
+    source_type: "prey2"
+    prey_num: 2
+    monkey_task_key: "prey11"
+    cp_type: 2
+    t_start: 1
+    t_end: 30

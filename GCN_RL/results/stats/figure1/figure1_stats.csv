@@ -1,0 +1,12 @@
+--- figure1_d3 ---
+Experiment_ID,Timestep,N,Mean_RMSE,SD_RMSE,Threshold (Radius),Normality_P,Test_Type,Statistic,P-Value,Significance
+fig1_d_task2,7,400,28.0326,16.4711,30,0.0,Wilcoxon Signed-Rank,-3.8695,5.4526649390175917e-05,***
+--- figure1_e1 ---
+Experiment_ID,Test_Type,Group,N_Control,Mean_Control,SD_Control,N_Exp,Mean_Exp,SD_Exp,Degree_of_Freedom,T-Statistic,P-Value,Significance
+fig1_e_task1,Permutation two-sided,Total,14344,0.961,0.194,1496,1.0,0.0,,0.039,9.99990000099999e-06,***
+--- figure1_e2 ---
+Experiment_ID,Test_Type,Group,N_Control,Mean_Control,SD_Control,N_Exp,Mean_Exp,SD_Exp,Degree_of_Freedom,T-Statistic,P-Value,Significance
+fig1_e_task2,Permutation two-sided,Total,15501,0.965,0.184,1485,1.0,0.0,,0.035,9.99990000099999e-06,***
+--- figure1_e3 ---
+Experiment_ID,Model_Type,Formula,Group_By,Term,Degree_of_Freedom,Coefficient,Odds_Ratio,Std_Error,Test_Statistic,P_Value,CI_95_Lower,CI_95_Upper,Significance,N_Obs
+fig1_f,GEE,catch_better ~ delta_v,seed,delta_v,1202,1.95967102,7.097,0.26071659,7.51647983,5.627075856955967e-14,1.44867588,2.47066615,***,1204

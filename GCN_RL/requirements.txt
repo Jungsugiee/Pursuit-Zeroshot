@@ -1,0 +1,11 @@
+distrax==0.1.5
+flax==0.8.4
+jax==0.4.28
+matplotlib==3.8.2
+numpy==2.4.3
+optax==0.2.8
+pandas==3.0.1
+PyYAML==6.0.3
+scipy==1.17.1
+seaborn==0.13.2
+statsmodels==0.14.4

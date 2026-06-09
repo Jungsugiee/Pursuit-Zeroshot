@@ -1,0 +1,152 @@
+model_dir: outputs/train_runs/gcn_rl
+output_dir: outputs/test_runs/gcn_rl
+
+num_seeds: 30
+num_trials_per_seed: 50
+max_steps_per_episode: 500
+action_mode: sample
+
+conditions:
+  - name: prey1
+    prey_num: 1
+    obs_type: random_array
+    friction: 0.0
+    task_type: normal
+    x_pixels: 1920
+    y_pixels: 1080
+    prey_slowest_speed: 10
+
+  - name: prey2
+    prey_num: 2
+    obs_type: random_array
+    friction: 0.0
+    task_type: normal
+    x_pixels: 1920
+    y_pixels: 1080
+    prey_slowest_speed: 10
+
+  - name: prey3
+    prey_num: 3
+    obs_type: random_array
+    friction: 0.0
+    task_type: normal
+    x_pixels: 1920
+    y_pixels: 1080
+    prey_slowest_speed: 10
+
+  - name: prey4
+    prey_num: 4
+    obs_type: random_array
+    friction: 0.0
+    task_type: normal
+    x_pixels: 1920
+    y_pixels: 1080
+    prey_slowest_speed: 10
+
+  - name: prey5
+    prey_num: 5
+    obs_type: random_array
+    friction: 0.0
+    task_type: normal
+    x_pixels: 1920
+    y_pixels: 1080
+    prey_slowest_speed: 10
+
+  - name: small_size
+    prey_num: 2
+    obs_type: random_array
+    friction: 0.0
+    task_type: normal
+    x_pixels: 1280
+    y_pixels: 720
+    prey_slowest_speed: 10
+
+  - name: medium_size
+    prey_num: 2
+    obs_type: random_array
+    friction: 0.0
+    task_type: normal
+    x_pixels: 1920
+    y_pixels: 1080
+    prey_slowest_speed: 10
+
+  - name: large_size
+    prey_num: 2
+    obs_type: random_array
+    friction: 0.0
+    task_type: normal
+    x_pixels: 2560
+    y_pixels: 1440
+    prey_slowest_speed: 10
+
+  - name: slow_speed
+    prey_num: 2
+    obs_type: random_array
+    friction: 0.0
+    task_type: normal
+    x_pixels: 1920
+    y_pixels: 1080
+    prey_slowest_speed: 4
+
+  - name: medium_speed
+    prey_num: 2
+    obs_type: random_array
+    friction: 0.0
+    task_type: normal
+    x_pixels: 1920
+    y_pixels: 1080
+    prey_slowest_speed: 7
+
+  - name: fast_speed
+    prey_num: 2
+    obs_type: random_array
+    friction: 0.0
+    task_type: normal
+    x_pixels: 1920
+    y_pixels: 1080
+    prey_slowest_speed: 10
+
+  - name: decrease_friction
+    prey_num: 2
+    obs_type: random_array
+    friction: -0.1
+    task_type: normal
+    x_pixels: 1920
+    y_pixels: 1080
+    prey_slowest_speed: 10
+
+  - name: normal_friction
+    prey_num: 2
+    obs_type: random_array
+    friction: 0.0
+    task_type: normal
+    x_pixels: 1920
+    y_pixels: 1080
+    prey_slowest_speed: 10
+
+  - name: increase_friction
+    prey_num: 2
+    obs_type: random_array
+    friction: 0.1
+    task_type: normal
+    x_pixels: 1920
+    y_pixels: 1080
+    prey_slowest_speed: 10
+
+  - name: predator
+    prey_num: 2
+    obs_type: random_array
+    friction: 0.0
+    task_type: pred
+    x_pixels: 1920
+    y_pixels: 1080
+    prey_slowest_speed: 10
+
+  - name: uncatchable
+    prey_num: 2
+    obs_type: random_array
+    friction: 0.0
+    task_type: uncatch
+    x_pixels: 1920
+    y_pixels: 1080
+    prey_slowest_speed: 10

@@ -1,0 +1,109 @@
+figures:
+  figure1:
+    enabled: true
+    steps: [plot, stats]
+    data_root: outputs/preprocess
+    panel_dir: results/panel_data/figure1
+    panel_root: results/panel_data
+    figure_dir: results/figures/figure1
+    stat_path: results/stats/figure1/figure1_stats.csv
+    monkey_dir: data/monkey_data
+
+  figure2:
+    enabled: false
+    steps: [plot, stats]
+    data_root: outputs/preprocess
+    panel_dir: results/panel_data/figure2
+    panel_root: results/panel_data
+    figure_dir: results/figures/figure2
+    stat_path: results/stats/figure2/figure2_stats.csv
+
+  figure3:
+    enabled: false
+    steps: [plot, stats]
+    data_root: outputs/preprocess
+    panel_dir: results/panel_data/figure3
+    panel_root: results/panel_data
+    figure_dir: results/figures/figure3
+    stat_path: results/stats/figure3/figure3_stats.csv
+
+  figure4:
+    enabled: false
+    steps: [plot, stats]
+    data_root: outputs/preprocess
+    panel_dir: results/panel_data/figure4
+    panel_root: results/panel_data
+    figure_dir: results/figures/figure4
+    stat_path: results/stats/figure4/figure4_stats.csv
+
+  figure5:
+    enabled: false
+    steps: [plot, stats]
+    data_root: outputs/preprocess
+    panel_dir: results/panel_data/figure5
+    panel_root: results/panel_data
+    figure_dir: results/figures/figure5
+    stat_path: results/stats/figure5/figure5_stats.csv
+
+  extended_figure1:
+    enabled: false
+    steps: [plot, stats]
+    data_root: outputs/preprocess
+    panel_dir: results/panel_data/extended_figure1
+    panel_root: results/panel_data
+    figure_dir: results/figures/extended_figure1
+    stat_path: results/stats/extended_figure1/extended_figure1_stats.csv
+
+  extended_figure2:
+    enabled: false
+    steps: [plot, stats]
+    data_root: outputs/preprocess
+    panel_dir: results/panel_data/extended_figure2
+    panel_root: results/panel_data
+    figure_dir: results/figures/extended_figure2
+    stat_path: results/stats/extended_figure2/extended_figure2_stats.csv
+
+  extended_figure3:
+    enabled: false
+    steps: [plot, stats]
+    data_root: outputs/preprocess
+    panel_dir: results/panel_data/extended_figure3
+    panel_root: results/panel_data
+    figure_dir: results/figures/extended_figure3
+    stat_path: results/stats/extended_figure3/extended_figure3_stats.csv
+
+  extended_figure4:
+    enabled: false
+    steps: [plot, stats]
+    data_root: outputs/preprocess
+    panel_dir: results/panel_data/extended_figure4
+    panel_root: results/panel_data
+    figure_dir: results/figures/extended_figure4
+    stat_path: results/stats/extended_figure4/extended_figure4_stats.csv
+
+  supplementary_figure1:
+    enabled: false
+    steps: [plot, stats]
+    data_root: outputs/preprocess
+    panel_dir: results/panel_data/supplementary_figure1
+    panel_root: results/panel_data
+    figure_dir: results/figures/supplementary_figure1
+    stat_path: results/stats/supplementary_figure1/supp_figure1_stats.csv
+
+  supplementary_figure2:
+    enabled: false
+    steps: [plot, stats]
+    data_root: outputs/preprocess
+    panel_dir: results/panel_data/supplementary_figure2
+    panel_root: results/panel_data
+    figure_dir: results/figures/supplementary_figure2
+    stat_path: results/stats/supplementary_figure2/supp_figure2_stats.csv
+
+  supplementary_figure3:
+    enabled: false
+    steps: [plot, stats]
+    data_root: outputs/preprocess
+    panel_dir: results/panel_data/supplementary_figure3
+    panel_root: results/panel_data
+    figure_dir: results/figures/supplementary_figure3
+    stat_path: results/stats/supplementary_figure3/supp_figure3_stats.csv

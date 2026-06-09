@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" viewBox="0 0 165.7 130.8">
+  <!-- Generator: Adobe Illustrator 30.2.1, SVG Export Plug-In . SVG Version: 2.1.1 Build 1)  -->
+  <defs>
+    <style>
+      .st0, .st1, .st2, .st3, .st4, .st5 {
+        fill: none;
+      }
+
+      .st6 {
+        font-family: ArialMT, Arial;
+        font-size: 10px;
+        isolation: isolate;
+      }
+
+      .st1, .st2 {
+        stroke-width: 1.7px;
+      }
+
+      .st1, .st2, .st3, .st4, .st5 {
+        stroke-linecap: square;
+      }
+
+      .st1, .st2, .st3, .st7, .st5 {
+        stroke-linejoin: round;
+      }
+
+      .st1, .st5 {
+        stroke: #93bad4;
+      }
+
+      .st8 {
+        clip-path: url(#clippath-1);
+      }
+
+      .st9 {
+        clip-path: url(#clippath-3);
+      }
+
+      .st10 {
+        clip-path: url(#clippath-4);
+      }
+
+      .st11 {
+        clip-path: url(#clippath-2);
+      }
+
+      .st12 {
+        clip-path: url(#clippath-7);
+      }
+
+      .st13 {
+        clip-path: url(#clippath-6);
+      }
+
+      .st14 {
+        clip-path: url(#clippath-9);
+      }
+
+      .st15 {
+        clip-path: url(#clippath-8);
+      }
+
+      .st16 {
+        clip-path: url(#clippath-5);
+      }
+
+      .st17 {
+        fill: #fff;
+      }
+
+      .st2, .st3 {
+        stroke: #e7298a;
+      }
+
+      .st4, .st7 {
+        stroke: #000;
+      }
+
+      .st7 {
+        stroke-width: .8px;
+      }
+
+      .st18 {
+        clip-path: url(#clippath);
+      }
+    </style>
+    <clipPath id="clippath">
+      <rect class="st0" x="19" y="7.2" width="139.5" height="110.9"/>
+    </clipPath>
+    <clipPath id="clippath-1">
+      <rect class="st0" x="19" y="7.2" width="139.5" height="110.9"/>
+    </clipPath>
+    <clipPath id="clippath-2">
+      <rect class="st0" x="19" y="7.2" width="139.5" height="110.9"/>
+    </clipPath>
+    <clipPath id="clippath-3">
+      <rect class="st0" x="19" y="7.2" width="139.5" height="110.9"/>
+    </clipPath>
+    <clipPath id="clippath-4">
+      <rect class="st0" x="19" y="7.2" width="139.5" height="110.9"/>
+    </clipPath>
+    <clipPath id="clippath-5">
+      <rect class="st0" x="19" y="7.2" width="139.5" height="110.9"/>
+    </clipPath>
+    <clipPath id="clippath-6">
+      <rect class="st0" x="19" y="7.2" width="139.5" height="110.9"/>
+    </clipPath>
+    <clipPath id="clippath-7">
+      <rect class="st0" x="19" y="7.2" width="139.5" height="110.9"/>
+    </clipPath>
+    <clipPath id="clippath-8">
+      <rect class="st0" x="19" y="7.2" width="139.5" height="110.9"/>
+    </clipPath>
+    <clipPath id="clippath-9">
+      <rect class="st0" x="19" y="7.2" width="139.5" height="110.9"/>
+    </clipPath>
+  </defs>
+  <g id="figure_1">
+    <g id="patch_1">
+      <path class="st17" d="M0,130.8h165.7V0H0v130.8Z"/>
+    </g>
+    <g id="axes_1">
+      <g id="patch_2">
+        <path class="st17" d="M19,118.1h139.5V7.2H19v110.9Z"/>
+      </g>
+      <g id="matplotlib.axis_2">
+        <g id="ytick_1">
+          <g id="line2d_1">
+            <path id="m82349512e7" class="st7" d="M19,118.1h3.5"/>
+          </g>
+          <g id="text_1">
+            <text class="st6" transform="translate(10 121.7)"><tspan x="0" y="0">0</tspan></text>
+          </g>
+        </g>
+        <g id="ytick_2">
+          <g id="line2d_2">
+            <path id="m82349512e71" data-name="m82349512e7" class="st7" d="M19,65.3h3.5"/>
+          </g>
+          <g id="text_2">
+            <text class="st6" transform="translate(7.2 68.9)"><tspan x="0" y="0">.5</tspan></text>
+          </g>
+        </g>
+        <g id="ytick_3">
+          <g id="line2d_3">
+            <path id="m82349512e72" data-name="m82349512e7" class="st7" d="M19,12.5h3.5"/>
+          </g>
+          <g id="text_3">
+            <text class="st6" transform="translate(10 16.1)"><tspan x="0" y="0">1</tspan></text>
+          </g>
+        </g>
+      </g>
+      <g id="line2d_4">
+        <g class="st18">
+          <path class="st2" d="M36.5,117.3l34.9.9,34.9-5.9,34.9,5.1"/>
+        </g>
+      </g>
+      <g id="line2d_5">
+        <g class="st8">
+          <path class="st3" d="M34.7,117.9h3.5M36.5,117.9v-1.2M34.7,116.7h3.5"/>
+        </g>
+      </g>
+      <g id="line2d_6">
+        <g class="st11">
+          <path class="st3" d="M69.6,118.3h3.5M71.4,118.3h0M69.6,118.2h3.5"/>
+        </g>
+      </g>
+      <g id="line2d_7">
+        <g class="st9">
+          <path class="st3" d="M104.5,115.1h3.5M106.2,115.1v-5.5M104.5,109.6h3.5"/>
+        </g>
+      </g>
+      <g id="line2d_8">
+        <g class="st10">
+          <path class="st3" d="M139.4,118h3.5M141.1,118v-1.1M139.4,116.9h3.5"/>
+        </g>
+      </g>
+      <g id="line2d_9">
+        <g class="st16">
+          <path class="st1" d="M36.5,77.5l34.9,18.2,34.9,8.6,34.9,12.3"/>
+        </g>
+      </g>
+      <g id="line2d_10">
+        <g class="st13">
+          <path class="st5" d="M34.7,80.6h3.5M36.5,80.6v-6.2M34.7,74.4h3.5"/>
+        </g>
+      </g>
+      <g id="line2d_11">
+        <g class="st12">
+          <path class="st5" d="M69.6,96.8h3.5M71.4,96.8v-2.4M69.6,94.4h3.5"/>
+        </g>
+      </g>
+      <g id="line2d_12">
+        <g class="st15">
+          <path class="st5" d="M104.5,106.9h3.5M106.2,106.9v-5.3M104.5,101.6h3.5"/>
+        </g>
+      </g>
+      <g id="line2d_13">
+        <g class="st14">
+          <path class="st5" d="M139.4,117.2h3.5M141.1,117.2v-1.2M139.4,115.9h3.5"/>
+        </g>
+      </g>
+      <g id="patch_3">
+        <path class="st4" d="M19,118.1V12.5"/>
+      </g>
+      <g id="patch_4">
+        <path class="st4" d="M19,118.1h139.5"/>
+      </g>
+    </g>
+  </g>
+</svg>

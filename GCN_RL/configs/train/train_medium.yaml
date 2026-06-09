@@ -1,0 +1,39 @@
+obs_type: "random_array"
+x_pixels: 1280
+y_pixels: 720
+prey_slowest_speed: 4
+reward: "12, 36, 60, 84, 108"
+player_acc: 0.01
+max_agent_vel: 220.0
+max_steps_in_episodes: 500
+time_penalty: -0.0001
+prey_num: 2
+colors_norm: "[1.0, 0.1, 0.3, 0.5, 0.7, 0.9]"
+task_type: "normal"
+init_weight_scale: 3.0
+
+graph_type": "GCN"
+node_out": 64
+attn_activation: "parallel_softmax"
+num_heads: 1
+temperature: 1.0
+
+rnn_hidden_dim: 512
+rnn_num_layers: 1
+head_hidden_dim: 128
+
+num_envs: 64
+num_steps: 128
+update_epochs: 1
+num_minibatches: 32
+total_timesteps: 250000000
+lr: 0.00001
+clip_eps: 0.2
+gamma: 0.99
+gae_lambda: 0.95
+ent_coef: 0.01
+vf_coef: 0.5
+edge_coef: 10.0
+max_grad_norm: 0.5
+eval_episodes: 40
+seed: 42
