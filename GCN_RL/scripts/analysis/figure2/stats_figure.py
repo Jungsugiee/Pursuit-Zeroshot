@@ -8,6 +8,7 @@ import statsmodels.api as sm
 from scripts.evaluation.pipeline.common.io_utils import load_figure_panel_data
 from scripts.analysis.utils.stats_utils import (save_figure_stats,
                                                 perform_unpaired_tests,
+                                                compared_paried_performance,
                                                 report_model_regression_result)
 
 
@@ -16,20 +17,30 @@ from scripts.analysis.utils.stats_utils import (save_figure_stats,
 # --------------------------------------------------
 
 def run_panel_d_stats(df: pd.DataFrame) -> pd.DataFrame:
-    """
-    Run panel d statistics.
-    """
-    result_df = perform_unpaired_tests(
-        control_df=df[df['agent_type']=="withoutGCN"],
-        exp_df=df[df['agent_type']=="Base-model"],
-        value_col="catch_pred",       
-        group_col="agent_type",  
-        equal_var=False,    
-        experiment_tag="fig2_d",
-        inculde_total=True
-    )
+    swap_df = df[df['agent_type'] == 'swap-model']
+    base_df = df[df['agent_type'] == 'Base-model']
+    nogcn_df = df[df['agent_type'] == 'withoutGCN']
 
-    return result_df
+    vs_base = compared_paried_performance(
+        control_df=base_df,
+        exp_df=swap_df,
+        value_col="catch_pred",
+        group_col="agent_type",
+        seed_col="seed",
+        test_method="paired_t",
+        experiment_tag="fig2_d_swap_vs_base",
+    )
+    
+    vs_nogcn = perform_unpaired_tests(
+        control_df=nogcn_df,
+        exp_df=base_df,
+        value_col="catch_pred",
+        group_col="agent_type",
+        equal_var=False,
+        experiment_tag="fig2_d_base_vs_nogcn",
+        inculde_total=True,
+    )
+    return pd.concat([vs_base, vs_nogcn], ignore_index=True)
 
 # --------------------------------------------------
 # Figure-level builder

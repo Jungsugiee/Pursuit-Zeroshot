@@ -49,8 +49,13 @@ def build_figure2_data(data_root: str | Path) -> dict[str, pd.DataFrame]:
         Dictionary with keys:
 
     """
+    # Panel d shows the edge-weight swap comparison (No-RS / Swap-model /
+    # Full-model) on the predator task, so its source is the swap
+    # preprocessing pipeline (configs/preprocess/swap.yaml) rather than the
+    # generalization pipeline's figure2_predator.parquet (which has only
+    # two agent_type values and no longer feeds this panel).
     figure_data = load_figure_condition_data(
-        data_root=Path(data_root) / "generalization" / "figure_data",
+        data_root=Path(data_root) / "swap" / "figure_data_base",
         figure_name="figure2",
     )
 

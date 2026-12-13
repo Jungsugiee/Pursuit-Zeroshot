@@ -468,6 +468,7 @@ def compared_paried_performance(
             data_exp = data_exp[:min_len]
         if len(data_ctrl) == 0 or len(data_exp) == 0:
             continue
+        dof = np.nan
         if test_method == 'wilcoxon':
             if np.allclose(data_exp, data_ctrl):
                 stat = 0
@@ -480,10 +481,14 @@ def compared_paried_performance(
                 mu = n * (n + 1) / 4
                 sigma = np.sqrt(n * (n + 1) * (2*n +1) / 24)
                 stat = (w - mu - 0.5 * np.sign(w - mu)) / sigma
-
+            # Wilcoxon is nonparametric; there is no classical degree of
+            # freedom to report, same convention as the permutation branch.
             test_name = f"Wilcoxon ({alternative})"
         elif test_method == 'paired_t':
-            stat, p_val = ttest_rel(data_exp, data_ctrl, alternative=alternative)
+            test_result = ttest_rel(data_exp, data_ctrl, alternative=alternative)
+            stat = test_result.statistic
+            p_val = test_result.pvalue
+            dof = getattr(test_result, 'df', len(data_exp) - 1)
             test_name = f"Paired t-test ({alternative})"
         else:
             diff, p_val = paired_permutation_test(data_exp, data_ctrl, n_permutations, alternative, random_state)
@@ -499,6 +504,7 @@ def compared_paried_performance(
             "N_Exp": len(data_exp),
             "Mean_Exp": np.mean(data_exp),
             "SD_Exp": np.std(data_exp, ddof=1),
+            "Degree_of_Freedom": dof,
             "Statistic": stat if test_method in ['wilcoxon', 'paired_t'] else diff,
             "P-Value": p_val,
             "Significance": get_significance(p_val)

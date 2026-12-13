@@ -72,7 +72,7 @@ def plot_panel_e1(df: pd.DataFrame, output_path: str, figure_name: str) -> None:
         yticks=[0.0, 0.5, 1.0],
         yticklabels=["0", ".5", "1"],
         xticks=["GCN RL", "H", "K"],
-        xticklabels=["GCN\nRL", "Monkey\nH", "Monkey\nK"],
+        xticklabels=["Full\nModel", "Monkey\nH", "Monkey\nK"],
         palette=base_monkey_palette, 
         ax=ax,
         show_legend=False,
@@ -100,7 +100,7 @@ def plot_panel_e2(df: pd.DataFrame, output_path: str, figure_name: str) -> None:
         yticks=[0.0, 0.5, 1.0],
         yticklabels=["0", ".5", "1"],
         xticks=["GCN RL", "H", "K"],
-        xticklabels=["GCN\nRL", "Monkey\nH", "Monkey\nK"],
+        xticklabels=["Full\nModel", "Monkey\nH", "Monkey\nK"],
         palette=base_monkey_palette, 
         ax=ax,
         show_legend=False,
@@ -168,11 +168,11 @@ def plot_figure1(
     df_e2 = panel_data.get("figure1_e2", pd.DataFrame())
     df_f = panel_data.get("figure1_f1", pd.DataFrame())
     
-    plot_panel_c(df_b, output_path, 'figure4_b')
-    plot_panel_d(df_d, output_path, 'fig1_d')
-    plot_panel_e1(df_e1, output_path, 'fig1_e1')
-    plot_panel_e2(df_e2, output_path, 'fig1_e2')
-    plot_panel_f(df_f, output_path, 'fig1_f')
+    plot_panel_c(df_b, output_path, 'figure1_c')
+    plot_panel_d(df_d, output_path, 'figure1_d')
+    plot_panel_e1(df_e1, output_path, 'figure1_e1')
+    plot_panel_e2(df_e2, output_path, 'figure1_e2')
+    plot_panel_f(df_f, output_path, 'figure1_f')
 
 def run(data_root: str, output_path: str) -> None:
     plot_figure1(

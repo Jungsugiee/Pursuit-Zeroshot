@@ -84,8 +84,8 @@ def plot_panel_c3(df: pd.DataFrame, output_path: str, figure_name: str) -> None:
         ci=95,
         n_boot=10000,
         rng_seed=0,
-        fig_width=2.5,
-        fig_height=2.5,
+        fig_width=3.5,
+        fig_height=3,
         save_path=f"{output_path}/{figure_name}.svg",
     )
 
@@ -121,7 +121,7 @@ def plot_panel_d2(df: pd.DataFrame, output_path: str, figure_name: str) -> None:
     """
     Plot panel d.
     """
-    fig, ax = plt.subplots(figsize=(2.5, 2))
+    fig, ax = plt.subplots(figsize=(3.5, 3))
     plot_rate_point(
         df,
         x_col='delta_value',
@@ -138,65 +138,11 @@ def plot_panel_d2(df: pd.DataFrame, output_path: str, figure_name: str) -> None:
         show_legend=False,
         save_path=f"{output_path}/{figure_name}.svg",
         left_set_bound=[0.0, 1.0],
-        font_size=10,
         line_width=1,
         capsize=0.1,
         hue_order = FIG4_ORDER,
     )
 
-def plot_panel_e1(df: pd.DataFrame, output_path: str, figure_name: str) -> None:
-    """
-    Plot panel e.
-    """
-    fig, ax = plt.subplots(figsize=(2.5, 3))
-    plot_rate_point(
-        df.sort_values('agent_type', ascending=False),
-        x_col='agent_type',
-        y_col='reward_rate',
-        hue_col="agent_type",
-        plot_type="bar",
-        xlabel="",
-        ylabel="Reward rate per trial",
-        yticks=[0.0, 0.5, 1.0],
-        yticklabels=["0", ".5", "1"],
-        xticks=[],
-        xticklabels=[],
-        palette=base_woaff_palette, 
-        ax=ax,
-        show_legend=False,
-        save_path=f"{output_path}/{figure_name}.svg",
-        left_set_bound=[0.0, 1.0],
-        bottom_set_bound=[-0.5, 1.0],
-        line_width=1,
-        hue_order = FIG4_ORDER
-    )
-
-def plot_panel_e2(df: pd.DataFrame, output_path: str, figure_name: str) -> None:
-    """
-    Plot panel e.
-    """
-    fig, ax = plt.subplots(figsize=(2.5, 2))
-    plot_rate_point(
-        df,
-        x_col='delta_value',
-        y_col='reward_rate',
-        hue_col="agent_type",
-        xlabel="",
-        ylabel="",
-        yticks=[0.0, 0.5, 1.0],
-        yticklabels=["0", ".5", "1"],
-        xticks=[],
-        xticklabels=[],
-        palette=base_woaff_palette, 
-        ax=ax,
-        show_legend=False,
-        save_path=f"{output_path}/{figure_name}.svg",
-        left_set_bound=[0.0, 1.0],
-        font_size=10, 
-        line_width=1,
-        capsize=0.1,
-        hue_order = FIG4_ORDER,
-    )
 
 # --------------------------------------------------
 # Figure builder
@@ -218,7 +164,7 @@ def plot_figure4(
     output_path : str or Path
         Output figure path.
     """
-    set_plot_style(font_size=12)
+    set_plot_style(font_size=18)
 
     shared_data = load_shared_data(
         data_root="data",
@@ -236,8 +182,7 @@ def plot_figure4(
     df_c3 = panel_data.get("figure4_c3", pd.DataFrame())
     df_d1 = panel_data.get("figure4_d1", pd.DataFrame())
     df_d2 = panel_data.get("figure4_d2", pd.DataFrame())
-    df_e1 = panel_data.get("figure4_e1", pd.DataFrame())
-    df_e2 = panel_data.get("figure4_e2", pd.DataFrame())
+
     
     plot_panel_b(df_b, output_path, 'figure4_b')
     plot_panel_c1(df_c1, output_path, 'figure4_c1')
@@ -245,8 +190,6 @@ def plot_figure4(
     plot_panel_c3(df_c3, output_path, 'figure4_c3')
     plot_panel_d1(df_d1, output_path, 'figure4_d1')
     plot_panel_d2(df_d2, output_path, 'figure4_d2')
-    plot_panel_e1(df_e1, output_path, 'figure4_e1')
-    plot_panel_e2(df_e2, output_path, 'figure4_e2')
 
 def run(data_root: str, output_path: str) -> None:
     plot_figure4(

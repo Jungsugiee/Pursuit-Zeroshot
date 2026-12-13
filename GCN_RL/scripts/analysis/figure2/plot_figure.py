@@ -8,7 +8,7 @@ from scripts.analysis.utils.plot_utils import (set_plot_style,
                                                plot_rate_point, 
                                                base_rs_palette, 
                                                plot_trajectory_comparison)
-from scripts.analysis.utils.figure_data_utils import FIG_SIZE, FIG2_ORDER
+from scripts.analysis.utils.figure_data_utils import FIG_SIZE
 import warnings
 warnings.filterwarnings("ignore", category=FutureWarning)
 
@@ -34,9 +34,13 @@ def plot_panel_b(df: pd.DataFrame, output_path: str, figure_name: str) -> None:
     )
     
 
+FIG2_SWAP_ORDER = ["Base-model", "swap-model", "withoutGCN"]
+base_rs_swap_palette = ['#93bad4', '#9DB8BB', '#e6ab02']
+
 def plot_panel_d(df: pd.DataFrame, output_path: str, figure_name: str) -> None:
     """
-    Plot panel d.
+    Plot panel d: edge-weight swap comparison on the predator task
+    (No-RS / Swap-model / Full-model).
     """
     fig, ax = plt.subplots(figsize=(FIG_SIZE))
     plot_rate_point(
@@ -49,17 +53,17 @@ def plot_panel_d(df: pd.DataFrame, output_path: str, figure_name: str) -> None:
         ylabel="Success Rate",
         yticks=[0.0, 0.5, 1.0],
         yticklabels=["0", ".5", "1"],
-        xticks=[0, 1],
-        xticklabels=["no-RS", "with-RS"],
-        palette=base_rs_palette, 
+        xticks=[0, 1, 2],
+        xticklabels=["No-RS\nModel", "Swap\nModel", "Full\nModel"],
+        palette=base_rs_swap_palette,
         ax=ax,
         show_legend=False,
         save_path=f"{output_path}/{figure_name}.svg",
         left_set_bound=[0.0, 1.0],
-        bottom_set_bound=[-0.5, 1.0],
+        bottom_set_bound=[-0.5, 2.0],
         line_width=2,
         capsize=0.2,
-        hue_order = FIG2_ORDER
+        hue_order=FIG2_SWAP_ORDER,
     )
 
 # --------------------------------------------------
