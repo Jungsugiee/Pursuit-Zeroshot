@@ -94,6 +94,7 @@ def build_model_from_config(config_dict: Dict[str, Any]) -> GCNRNNActorCritic:
         init_weight_scale=config_dict.get("init_weight_scale", 3.0),
         temperature=config_dict.get("temperature", 1.0),
         task_type=config_dict.get("task_type"),
+        swap_two_prey_edges=config_dict.get("swap_two_prey_edges"),
     )
 
 

@@ -1,3 +1,4 @@
 --- figure2_d ---
-Experiment_ID,Test_Type,Group,N_Control,Mean_Control,SD_Control,N_Exp,Mean_Exp,SD_Exp,Degree_of_Freedom,T-Statistic,P-Value,Significance
-fig2_d,Welch's t-test two-sided,Total,30,0.056,0.027,30,0.552,0.072,37.04423205005476,35.144,4.7222325873495834e-30,***
+Experiment_ID,Test_Type,Group,N_Control,Mean_Control,SD_Control,N_Exp,Mean_Exp,SD_Exp,Degree_of_Freedom,Statistic,P-Value,Significance,T-Statistic
+fig2_d_swap_vs_base,Paired t-test (two-sided),Total,30,0.5516,0.0723,30,0.2218,0.0702,29.0,-18.764832366777288,9.171281905156387e-18,***,
+fig2_d_base_vs_nogcn,Welch's t-test two-sided,Total,30,0.056,0.027,30,0.552,0.072,37.04423205005476,,4.7222325873495834e-30,***,35.144

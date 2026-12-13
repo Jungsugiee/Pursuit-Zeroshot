@@ -59,6 +59,7 @@ class GCNRNNActorCritic(nn.Module):
     init_weight_scale: float = 3.0
     temperature: float = 1.0
     task_type: str = None
+    swap_two_prey_edges: bool = False
 
     @nn.compact
     def __call__(
@@ -129,7 +130,9 @@ class GCNRNNActorCritic(nn.Module):
             S=S,
             num_node=num_node,
         )
-
+        # test for swapping two prey edges
+        if self.swap_two_prey_edges:
+            modified_adj_matrix = self._swap_two_prey_edges(modified_adj_matrix, mask)
         # --------------------------------------------------
         # 5) Encode graph features
         # --------------------------------------------------
@@ -434,6 +437,13 @@ class GCNRNNActorCritic(nn.Module):
             # to node features downstream.
             attn_prob = jnp.where(mask, adj_input, -1e9)
             modified_adj_matrix = jax.nn.softmax(attn_prob, axis=-1)
+            if self.task_type == "pred":
+                prey_value = x[..., 2]
+                min_arg = jnp.argmin(prey_value, axis=1)
+                modified_adj_matrix = modified_adj_matrix.at[
+                    jnp.arange(modified_adj_matrix.shape[0]), min_arg
+                ].set(-0.1)
+
             modified_adj_matrix = jnp.expand_dims(modified_adj_matrix, axis=-1)
             target_rank = modified_adj_matrix
 
@@ -697,7 +707,26 @@ class GCNRNNActorCritic(nn.Module):
         feature_sums = jnp.sum(x, axis=-1)
         mask = (feature_sums != 0).astype(jnp.float32)
         return mask.at[:, 0].set(0)
+    def _swap_two_prey_edges(self, adj, mask):
+        def swap_one(a, valid):
+            valid = valid.astype(jnp.bool_)
+            valid = valid.at[0].set(False)
 
+            ids = jnp.arange(a.shape[0])
+            first = jnp.min(jnp.where(valid, ids, a.shape[0]))
+            last = jnp.max(jnp.where(valid, ids, -1))
+
+            do_swap = jnp.sum(valid) == 2
+
+            perm = jnp.where(
+                do_swap & (ids == first),
+                last,
+                jnp.where(do_swap & (ids == last), first, ids),
+            )
+
+            return a[perm[:, None], perm[None, :]]
+
+        return jax.vmap(swap_one)(adj, mask)
 
 def scaled_normal(stddev: float):
     """

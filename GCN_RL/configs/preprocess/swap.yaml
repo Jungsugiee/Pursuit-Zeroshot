@@ -1,0 +1,23 @@
+stage: all
+
+paths:
+  base_dir: outputs
+  summary_output_prefix: outputs/preprocess/swap/merged_base
+  figure_output_dir: outputs/preprocess/swap/figure_data_base
+
+options:
+  skip_if_summary_exists: false
+  skip_if_figure_exists: false
+  require_non_empty_summary: true
+
+summary:
+  model_folder_map:
+    Base-model: test_runs/gcn_rl
+    swap-model: test_runs/gcn_rl_swap
+    withoutGCN: "test_runs/withoutgcn"
+
+figure_data:
+  figures:
+    figure2:
+      agents: [Base-model, swap-model, withoutGCN]
+      conditions: [number, predator]

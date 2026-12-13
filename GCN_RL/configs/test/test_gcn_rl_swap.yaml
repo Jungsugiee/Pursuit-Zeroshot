@@ -1,0 +1,26 @@
+model_dir: outputs/train_runs/gcn_rl_swap
+output_dir: outputs/test_runs/gcn_rl_swap
+
+num_seeds: 30
+num_trials_per_seed: 50
+max_steps_per_episode: 500
+action_mode: sample
+
+conditions:
+  - name: prey2
+    prey_num: 2
+    obs_type: random_array
+    friction: 0.0
+    task_type: normal
+    x_pixels: 1920
+    y_pixels: 1080
+    prey_slowest_speed: 10
+
+  - name: predator
+    prey_num: 2
+    obs_type: random_array
+    friction: 0.0
+    task_type: pred
+    x_pixels: 1920
+    y_pixels: 1080
+    prey_slowest_speed: 10
